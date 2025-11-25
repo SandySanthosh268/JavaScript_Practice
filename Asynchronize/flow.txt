@@ -1,0 +1,13 @@
+call stack (LIFO)
+web APIs
+call back queue(FIFO)
+event loop
+
+
+event loop -->
+micro task queue - first priority
+   ->promise
+
+macro task queue - second
+  -> setTimeOut
+  -> setInterval  

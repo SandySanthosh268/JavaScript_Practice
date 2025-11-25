@@ -19,3 +19,13 @@ function fun4 (a,b){
 }
 
 fun3(fun4(10,10),10,20)
+
+
+console.log("------------------------------------------------------------------");
+
+//simple interrest 
+
+function simpleInter (p,n,r){
+  return (p*n*r )/100
+}
+console.log(simpleInter(20000, 2, 10));
